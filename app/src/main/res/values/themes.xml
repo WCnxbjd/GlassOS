@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.GlassOS" parent="@android:style/Theme.Wallpaper.NoTitleBar.Fullscreen" />
+</resources>
